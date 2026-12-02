@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026-10-05@abc.au.dk
-DTSTAMP:20261201T141449Z
+DTSTAMP:20261202T190434Z
 DTSTART:20261005T110000Z
 DTEND:20261005T130000Z
 SUMMARY:GitHub automation & AI repo management – Samuele Soraggi\, Specia
@@ -33,7 +33,7 @@ URL:https://docs.google.com/forms/d/e/1FAIpQLSfwMmIgA0U-KWAzhZ-LRosjbSQnW76
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24@abc.au.dk
-DTSTAMP:20261201T141449Z
+DTSTAMP:20261202T190434Z
 DTSTART:20261124T120000Z
 DTEND:20261124T140000Z
 SUMMARY:AI tools and frameworks in research – Diana Sharysh\, Postdoc –
@@ -58,34 +58,40 @@ URL:https://docs.google.com/forms/d/e/1FAIpQLSfYF5_SfHh12aXNslJDm65X4jIfpF6
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10@abc.au.dk
-DTSTAMP:20261201T141449Z
+DTSTAMP:20261202T190434Z
 DTSTART:20261210T120000Z
 DTEND:20261210T140000Z
 SUMMARY:The role of knowledge in high level cognition: perspectives from hu
  mans and AI – Yoed Kenett\, Associate Professor – Technion\, Israel
-DESCRIPTION:Abstract coming soon\n\n\nDr. Yoed Kenett is an Associate Profe
- ssor at the Faculty of Data and Decision Sciences at the Technion – Isra
- el Institute of Technology.\n\nDuring the academic year of 2026-2027 he is
-  on Sabbatical at the Department of Management and AIAS at Aarhus Universi
- ty. His research computationally and empirically investigates the role of 
- knowledge in high-level cognition\, focusing on creativity\, associative t
- hinking\, memory search\, and question asking\, in typical and atypical po
- pulations.\n\nTo investigate these issues\, he applies computational tools
-  from network science\, natural language processing\, and machine learning
- \, coupled with empirical cognitive and neural research. Prof. Kenett is t
- he Research Director in the Executive Committee of the Society for the Neu
- roscience of Creativity\, has won the 2021 Berlyne award for excellent res
- earch by a junior scientist\, and in 2025 was recognized as a rising star 
- in creativity research by the European ISSCI.\n\nSign up: https://forms.gl
- e/AySHTX5M46LBp2VK9
-LOCATION:Room TBA\, AIAS\, main campus
+DESCRIPTION:Yoed N. Kenett\, Associate Professor at the Technion – Israel
+  Institute of Technology and AIAS visiting fellow\, will talk about ‘The
+  role of knowledge in high-level cognition’\nHe will touch on topics suc
+ h as:\nHow knowledge\, and the way we use it\, is the scaffolding of human
+  creativity\nWhat are the neural mechanisms that support creativity?\nWho 
+ is more creative\, man or AI?\nHow does AI impact children’s brain when 
+ undergoing creative tasks?\nCreatvity in health\, learning\, and aging\nTr
+ anslational creativity research and enhancement\n\n\nDuring the academic y
+ ear of 2026-2027 Yoed is on Sabbatical at the Department of Management and
+  AIAS at Aarhus University. His research computationally and empirically i
+ nvestigates the role of knowledge in high-level cognition\, focusing on cr
+ eativity\, associative thinking\, memory search\, and question asking\, in
+  typical and atypical populations.\n\nTo investigate these issues\, he app
+ lies computational tools from network science\, natural language processin
+ g\, and machine learning\, coupled with empirical cognitive and neural res
+ earch. Prof. Kenett is the Research Director in the Executive Committee of
+  the Society for the Neuroscience of Creativity\, has won the 2021 Berlyne
+  award for excellent research by a junior scientist\, and in 2025 was reco
+ gnized as a rising star in creativity research by the European ISSCI.\n\nS
+ ign up: https://forms.gle/AySHTX5M46LBp2VK9\n\nJoin online: https://aarhus
+ university.zoom.us/my/abcfocus
+LOCATION:Room 1630-301\, AIAS\, main campus
 CATEGORIES:Talk,network science,natural language processing,machine learnin
  g
 URL:https://forms.gle/AySHTX5M46LBp2VK9
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19@abc.au.dk
-DTSTAMP:20261201T141449Z
+DTSTAMP:20261202T190434Z
 DTSTART:20270119T120000Z
 DTEND:20270119T140000Z
 SUMMARY:Building Biology In Silico: Spiking Neural Networks as Windows into
@@ -103,7 +109,7 @@ URL:https://forms.gle/BA73MtNZKMz8iA9J8
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-01@abc.au.dk
-DTSTAMP:20261201T141449Z
+DTSTAMP:20261202T190434Z
 DTSTART:20270201T150000Z
 DTEND:20270201T180000Z
 SUMMARY:AlphaFold movie night and talk by Associate Professor Michael Westb
@@ -118,7 +124,7 @@ URL:https://forms.gle/UF6u41mCwhhqEjGVA
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-25@abc.au.dk
-DTSTAMP:20261201T141449Z
+DTSTAMP:20261202T190434Z
 DTSTART:20270225T120000Z
 DTEND:20270225T140000Z
 SUMMARY:Path2Space\, AI Approach for Cancer Biomarker Discovery – Dimitri
@@ -147,7 +153,7 @@ URL:https://forms.gle/R8zT253pWV5Ciqsr6
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-18@abc.au.dk
-DTSTAMP:20261201T141449Z
+DTSTAMP:20261202T190434Z
 DTSTART:20270318T120000Z
 DTEND:20270318T140000Z
 SUMMARY:Learning from Neural Signals: Signal Decomposition and Self-Supervi
