@@ -1,14 +1,14 @@
 [
   {
-    "listing": "/legacy/news.html",
-    "items": []
-  },
-  {
     "listing": "/content.html",
     "items": [
       "/content/2026-11-24-ai-tools-research/index.html",
       "/content/2026-10-05-github-automation/index.html"
     ]
+  },
+  {
+    "listing": "/legacy/news.html",
+    "items": []
   },
   {
     "listing": "/legacy/Documentation.html",
