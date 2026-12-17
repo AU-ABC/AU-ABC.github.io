@@ -1,0 +1,32 @@
+---
+title: "The role of knowledge in high level cognition: perspectives from humans and AI"
+subtitle: "Yoed N. Kenett, Associate Professor, Technion – Israel Institute of Technology"
+description: "Knowledge as the scaffolding of creativity, its neural mechanisms, and creativity in humans versus AI."
+date: 2026-12-10
+categories: [Talk, network science, natural language processing, machine learning]
+image: role-of-knowledge-thumbnail.png   # add the thumbnail file in this folder and uncomment
+---
+
+**When:** 10 December 2026, 13:00–15:00
+**Where:** Room 1630-301, AIAS, main campus
+
+## Recording
+
+{{< video https://www.youtube.com/watch?v=iwNHpIAbueY >}}
+
+## Topics
+
+Yoed N. Kenett, Associate Professor at the Technion – Israel Institute of Technology and AIAS visiting fellow, talked about the role of knowledge in high-level cognition:
+
+- How knowledge, and the way we use it, is the scaffolding of human creativity
+- What are the neural mechanisms that support creativity?
+- Who is more creative, man or AI?
+- How does AI impact children's brain when undergoing creative tasks?
+- Creativity in health, learning, and aging
+- Translational creativity research and enhancement
+
+## About the speaker
+
+During the academic year 2026–2027 Yoed is on sabbatical at the Department of Management and AIAS at Aarhus University. His research computationally and empirically investigates the role of knowledge in high-level cognition, focusing on creativity, associative thinking, memory search, and question asking, in typical and atypical populations. To investigate these issues, he applies computational tools from network science, natural language processing, and machine learning, coupled with empirical cognitive and neural research.
+
+Prof. Kenett is the Research Director in the Executive Committee of the Society for the Neuroscience of Creativity, won the 2021 Berlyne award for excellent research by a junior scientist, and in 2025 was recognized as a rising star in creativity research by the European ISSCI.
