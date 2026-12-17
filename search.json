@@ -1050,41 +1050,6 @@
     "text": "Clustering\nNow we go straight into clustering. Now it is very popular to pull cluster labels from large cell atlases, but it is good to know how to do it manually by looking at markers. First of all we calculate cell similarities (neighbors) and a clustering. We choose a small resolution parameters to avoid a too fine-grained clustering inthe tutorial. Your clusters might be looking different than in this tutorial!\n\nsample &lt;- FindNeighbors(sample, dims = 1:15)\nsample &lt;- FindClusters(sample, resolution = 0.3)\n\nComputing nearest neighbor graph\n\nComputing SNN\n\n\n\nModularity Optimizer version 1.3.0 by Ludo Waltman and Nees Jan van Eck\n\nNumber of nodes: 3883\nNumber of edges: 113438\n\nRunning Louvain algorithm...\nMaximum modularity in 10 random starts: 0.9486\nNumber of communities: 11\nElapsed time: 0 seconds\n\n\nNotice how cluster numbers are now assigned to the active.ident assay, unused until now.\n\nsample@active.ident[1:10]\n\nAAACCTGAGCCTATGT-16AAACCTGAGCTTTGGT-14AAACCTGAGTACGCCC-17AAACCTGAGTGAATTG-15AAACCTGCAGAGCCAA-15AAACCTGGTAGGGTAC-10AAACCTGGTCAGAAGC-19AAACCTGGTCGTGGCT-13AAACCTGTCTCTGTCG-10AAACGGGAGATGTGGC-14\n\n\n    \n        Levels:\n    \n    \n    '0''1''2''3''4''5''6''7''8''9''10'\n\n\n\nYou can plot the clusters as well on UMAP (or PCA)\n\nDimPlot(sample, reduction = 'umap', label=TRUE, label.size = 10)\n\n\n\n\n\n\n\n\nNow let’s look to some broad markers categories for spermatogenesis. This step requires biological knowledge of your data, and you can look at the literature or other resources to find the markers. For example, we can look at markers for spermatogonia, spermatocytes, and spermatids.\n\ncat(\"Spermatogonia Markers\\n\")\nFeaturePlot(sample, features = c('MKI67','DMRT1','STRA8','ID4'))\n\nSpermatogonia Markers\n\n\n\n\n\n\n\n\n\n\ncat(\"Spermatocytes Markers\\n\")\nFeaturePlot(sample, features = c('MEIOB','SYCP1','TEX101','PIWIL1','SPATA16','CLGN'))\n\nSpermatocytes Markers\n\n\n\n\n\n\n\n\n\n\ncat(\"Spermatid Markers\\n\")\nFeaturePlot(sample, features = c('PRM1','PRM2','PRM3','AKAP4','SPATA9','SPAM1'))\n\nSpermatid Markers\n\n\n\n\n\n\n\n\n\nWe also look for some somatic markers\n\ncat(\"Somatic Markers\\n\")\nFeaturePlot(sample, features = c('VIM','CTSL'))\n\nSomatic Markers\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nTip\n\n\n\nNote how the somatic marker CTSL also ends where we might have another cell type. This happens often as there are markers involved in multiple biological processes! This is why it is important to look at multiple markers and not just one.\n\n\n\nRenaming clusters\nNow, we can choose to rename the clusters to more meaningful names. Simply create a named vector with the old and new names separated by :.\n\n\n\n\n\n\nWarning\n\n\n\nFill out the example vector below yourself!\n\n\n\nnew_names = c(\n    '0'='clusterA',\n    '1'='clusterB',\n    '2'='clusterC')\n\nBelow, you substitute the cluster names with the new names. You can also use the RenameIdents function to rename the clusters.\n\nsample@meta.data$new_clusters = recode(Idents(sample), !!!new_names)\nsample@active.ident = as.factor(sample@meta.data$new_clusters)\nnames(sample@active.ident) = colnames(sample)\n\nNow you are ready to look at your clustering!\n\nDimPlot(sample, reduction = 'umap', label=TRUE, label.size = 10)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nNow you are ready to go on with your analysis. You can look at differential expression, cell cycle, and other analyses. Those will come in a second tutorial of the ABC, so keep your eyes on our documentation.\nIn the meanwhile, you can try further tutorials on the Seurat website, or look at the Seurat vignettes for more advanced analyses.\nWe at the ABC also work with single cell analysis regularly, so do not hesitate to ask us for help!"
   },
   {
-    "objectID": "content/2026-11-24-ai-tools-research/index.html",
-    "href": "content/2026-11-24-ai-tools-research/index.html",
-    "title": "AI tools and frameworks in research",
-    "section": "",
-    "text": "When: 24 November 2026, 13:00–15:00 Where: Room 1630-301, AIAS, main campus"
-  },
-  {
-    "objectID": "content/2026-11-24-ai-tools-research/index.html#recording",
-    "href": "content/2026-11-24-ai-tools-research/index.html#recording",
-    "title": "AI tools and frameworks in research",
-    "section": "Recording",
-    "text": "Recording"
-  },
-  {
-    "objectID": "content/2026-11-24-ai-tools-research/index.html#topics",
-    "href": "content/2026-11-24-ai-tools-research/index.html#topics",
-    "title": "AI tools and frameworks in research",
-    "section": "Topics",
-    "text": "Topics\nDiana Sharysh, postdoc at DREAM Lab at AU Biomedicine, talked about AI tools and frameworks after extensive experience speeding up development and coding:\n\nSetting up Claude Code, when and how to use it\nKnowledge databases and scaling up research\n“Hygiene” practices for GenomeDK\nTools like Biomni for non-coders\nMaking the framework more comprehensive, creating “blocks of work”\nAI scientist: hyped but interesting"
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Behind the ABC - Who we are",
-    "section": "",
-    "text": "We organise the cafe as a collaboration between the Bioinformatics Research Center and the Core Bioinformatics Facility.\nOur shared email address for general enquiries about the cafe is abc.focus@au.dk.\n\nBehind the ABC - Who we are\n\n\n\n\n\n\n\nPeople\nWhat do I do\n\n\n\n\n\nPer Qvist: Ass.Prof. at AU biomed, leads as well the Core Bioinformatics Facility. Most importantly, has been managing constant cake and drinks flow to the ABC, which has been making him invaluable to all participants!\n\n\n\nSamuele Soraggi: Special consultant at the department of bioinformatics after a migration from the field of mathematics. He often throws himself to unknown buggy pieces of code with duct tape and a hammer until they work.\n\n\n\nMarie Sønderstrup: Phd Student at The department of biomedicine. Is the inspirator of the ABC, after living through the deep frustration of understanding how to code.\n\n\n\nManuel Peral Vazquez: Phd Student at Department of Molecular Biology and Genetics - Cellular Health, Intervention, and Nutrition. He loves to dig into the amenities of the bash command line and trying out interesting things.\n\n\n\nDimitrios Pediotidis-Maniatis: Consultant at the bioinformatics core facility. Probably the person with the highest attendance to the ABC! He masters a lot of things in bash and R - test him out!\n\n\n\njacob Egemose Høgfeldt: He is also consultant at the bioinformatics core facility, and knows a great deal of bioinformatics and data science. He is the absolute go-to person for bulkRNA sequencing questions together with Dimitrios."
-  },
-  {
-    "objectID": "calendar.html",
-    "href": "calendar.html",
-    "title": "Events calendar",
-    "section": "",
-    "text": "Click on an event to see its details, sign up, and add it to your own calendar.\n\n  \n    Subscribe to all ABC events\n    Your calendar app will add new events and updates automatically.\n  \n  \n    Apple / Outlook desktop\n    Google\n    Outlook web\n    Copy link\n  \n\n\n\n\n\n  \n    \n      \n        \n        \n      \n      \n        \n        When: \n        Where: \n        \n        \n          Sign up\n          Join on Zoom\n        \n      \n      \n        Add to calendar:\n        Download .ics\n        Google\n        Outlook"
-  },
-  {
     "objectID": "content/2026-10-05-github-automation/index.html",
     "href": "content/2026-10-05-github-automation/index.html",
     "title": "GitHub automation & AI repo management",
@@ -1106,11 +1071,74 @@
     "text": "Topics\nUsing GitHub and Copilot AI to manage, automate and publish your repository. A demo where we create a GitHub repository with:\n\nAutomated tests of the code\nAn automated workflow for publishing as a webpage\nVersion upgrades for packages\nContainer publication\nSecret variables\n\nAll this with the help of GitHub Copilot, which can create automations in repositories very effectively."
   },
   {
+    "objectID": "calendar.html",
+    "href": "calendar.html",
+    "title": "Events calendar",
+    "section": "",
+    "text": "Click on an event to see its details, sign up, and add it to your own calendar.\n\n  \n    Subscribe to all ABC events\n    Your calendar app will add new events and updates automatically.\n  \n  \n    Apple / Outlook desktop\n    Google\n    Outlook web\n    Copy link\n  \n\n\n\n\n\n  \n    \n      \n        \n        \n      \n      \n        \n        When: \n        Where: \n        \n        \n          Sign up\n          Join on Zoom\n        \n      \n      \n        Add to calendar:\n        Download .ics\n        Google\n        Outlook"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Behind the ABC - Who we are",
+    "section": "",
+    "text": "We organise the cafe as a collaboration between the Bioinformatics Research Center and the Core Bioinformatics Facility.\nOur shared email address for general enquiries about the cafe is abc.focus@au.dk.\n\nBehind the ABC - Who we are\n\n\n\n\n\n\n\nPeople\nWhat do I do\n\n\n\n\n\nPer Qvist: Ass.Prof. at AU biomed, leads as well the Core Bioinformatics Facility. Most importantly, has been managing constant cake and drinks flow to the ABC, which has been making him invaluable to all participants!\n\n\n\nSamuele Soraggi: Special consultant at the department of bioinformatics after a migration from the field of mathematics. He often throws himself to unknown buggy pieces of code with duct tape and a hammer until they work.\n\n\n\nMarie Sønderstrup: Phd Student at The department of biomedicine. Is the inspirator of the ABC, after living through the deep frustration of understanding how to code.\n\n\n\nManuel Peral Vazquez: Phd Student at Department of Molecular Biology and Genetics - Cellular Health, Intervention, and Nutrition. He loves to dig into the amenities of the bash command line and trying out interesting things.\n\n\n\nDimitrios Pediotidis-Maniatis: Consultant at the bioinformatics core facility. Probably the person with the highest attendance to the ABC! He masters a lot of things in bash and R - test him out!\n\n\n\njacob Egemose Høgfeldt: He is also consultant at the bioinformatics core facility, and knows a great deal of bioinformatics and data science. He is the absolute go-to person for bulkRNA sequencing questions together with Dimitrios."
+  },
+  {
+    "objectID": "content/2026-11-24-ai-tools-research/index.html",
+    "href": "content/2026-11-24-ai-tools-research/index.html",
+    "title": "AI tools and frameworks in research",
+    "section": "",
+    "text": "When: 24 November 2026, 13:00–15:00 Where: Room 1630-301, AIAS, main campus"
+  },
+  {
+    "objectID": "content/2026-11-24-ai-tools-research/index.html#recording",
+    "href": "content/2026-11-24-ai-tools-research/index.html#recording",
+    "title": "AI tools and frameworks in research",
+    "section": "Recording",
+    "text": "Recording"
+  },
+  {
+    "objectID": "content/2026-11-24-ai-tools-research/index.html#topics",
+    "href": "content/2026-11-24-ai-tools-research/index.html#topics",
+    "title": "AI tools and frameworks in research",
+    "section": "Topics",
+    "text": "Topics\nDiana Sharysh, postdoc at DREAM Lab at AU Biomedicine, talked about AI tools and frameworks after extensive experience speeding up development and coding:\n\nSetting up Claude Code, when and how to use it\nKnowledge databases and scaling up research\n“Hygiene” practices for GenomeDK\nTools like Biomni for non-coders\nMaking the framework more comprehensive, creating “blocks of work”\nAI scientist: hyped but interesting"
+  },
+  {
+    "objectID": "content/2026-12-10-knowledge-high-level-cognition/index.html",
+    "href": "content/2026-12-10-knowledge-high-level-cognition/index.html",
+    "title": "The role of knowledge in high level cognition: perspectives from humans and AI",
+    "section": "",
+    "text": "When: 10 December 2026, 13:00–15:00 Where: Room 1630-301, AIAS, main campus"
+  },
+  {
+    "objectID": "content/2026-12-10-knowledge-high-level-cognition/index.html#recording",
+    "href": "content/2026-12-10-knowledge-high-level-cognition/index.html#recording",
+    "title": "The role of knowledge in high level cognition: perspectives from humans and AI",
+    "section": "Recording",
+    "text": "Recording"
+  },
+  {
+    "objectID": "content/2026-12-10-knowledge-high-level-cognition/index.html#topics",
+    "href": "content/2026-12-10-knowledge-high-level-cognition/index.html#topics",
+    "title": "The role of knowledge in high level cognition: perspectives from humans and AI",
+    "section": "Topics",
+    "text": "Topics\nYoed N. Kenett, Associate Professor at the Technion – Israel Institute of Technology and AIAS visiting fellow, talked about the role of knowledge in high-level cognition:\n\nHow knowledge, and the way we use it, is the scaffolding of human creativity\nWhat are the neural mechanisms that support creativity?\nWho is more creative, man or AI?\nHow does AI impact children’s brain when undergoing creative tasks?\nCreativity in health, learning, and aging\nTranslational creativity research and enhancement"
+  },
+  {
+    "objectID": "content/2026-12-10-knowledge-high-level-cognition/index.html#about-the-speaker",
+    "href": "content/2026-12-10-knowledge-high-level-cognition/index.html#about-the-speaker",
+    "title": "The role of knowledge in high level cognition: perspectives from humans and AI",
+    "section": "About the speaker",
+    "text": "About the speaker\nDuring the academic year 2026–2027 Yoed is on sabbatical at the Department of Management and AIAS at Aarhus University. His research computationally and empirically investigates the role of knowledge in high-level cognition, focusing on creativity, associative thinking, memory search, and question asking, in typical and atypical populations. To investigate these issues, he applies computational tools from network science, natural language processing, and machine learning, coupled with empirical cognitive and neural research.\nProf. Kenett is the Research Director in the Executive Committee of the Society for the Neuroscience of Creativity, won the 2021 Berlyne award for excellent research by a junior scientist, and in 2025 was recognized as a rising star in creativity research by the European ISSCI."
+  },
+  {
     "objectID": "content.html",
     "href": "content.html",
     "title": "Content",
     "section": "",
-    "text": "Documentation, slides and recordings from past ABC events.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAI tools and frameworks in research\n\n\n\nTalk\n\nAgents\n\nNon-coders\n\nGenomeDK\n\n\n\nClaude Code, knowledge databases, GenomeDK hygiene, Biomni for non-coders and AI scientists.\n\n\n\nNov 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nGitHub automation & AI repo management\n\n\n\nWorkshop\n\nGitHub\n\nCopilot\n\nGenomeDK\n\n\n\nAutomated tests, web publishing, package upgrades, containers and secrets with GitHub and Copilot.\n\n\n\nOct 5, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "Documentation, slides and recordings from past ABC events.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe role of knowledge in high level cognition: perspectives from humans and AI\n\n\n\nTalk\n\nnetwork science\n\nnatural language processing\n\nmachine learning\n\n\n\nKnowledge as the scaffolding of creativity, its neural mechanisms, and creativity in humans versus AI.\n\n\n\nDec 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nAI tools and frameworks in research\n\n\n\nTalk\n\nAgents\n\nNon-coders\n\nGenomeDK\n\n\n\nClaude Code, knowledge databases, GenomeDK hygiene, Biomni for non-coders and AI scientists.\n\n\n\nNov 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nGitHub automation & AI repo management\n\n\n\nWorkshop\n\nGitHub\n\nCopilot\n\nGenomeDK\n\n\n\nAutomated tests, web publishing, package upgrades, containers and secrets with GitHub and Copilot.\n\n\n\nOct 5, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "legacy/documentation/2024-06-13-ABC1.html",
