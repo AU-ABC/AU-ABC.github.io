@@ -1,5 +1,9 @@
 [
   {
+    "listing": "/legacy/news.html",
+    "items": []
+  },
+  {
     "listing": "/content.html",
     "items": [
       "/content/2026-12-10-knowledge-high-level-cognition/index.html",
@@ -30,9 +34,5 @@
       "/legacy/documentation/2026-04-23-scRNA-omics3.html",
       "/legacy/documentation/2024-10-10-usegdk.html"
     ]
-  },
-  {
-    "listing": "/legacy/news.html",
-    "items": []
   }
 ]
